@@ -1,0 +1,332 @@
+{
+	"source": "Lidl Prospekt",
+	"valid_from": "2026-07-13",
+	"valid_until": "2026-07-18",
+	"products": [
+		{
+			"name": "Heidelbeer-Vanille-Hörnchen",
+			"canonical_name": "vanille hörnchen",
+			"category": "brot_backwaren",
+			"price": 0.99,
+			"price_unit": "Stück",
+			"discount_label": "Aktion",
+			"currency": "EUR"
+		},
+		{
+			"name": "Dunkin' Donuts Kakao Haselnuss",
+			"canonical_name": "donuts",
+			"category": "brot_backwaren",
+			"brand": "Dunkin'",
+			"price": 2.59,
+			"price_unit": "2er-Pack, 164 g",
+			"unit_price": "1 kg = 15.79 €",
+			"currency": "EUR"
+		},
+		{
+			"name": "Fladenbrot mit Kümmel und Sesam",
+			"canonical_name": "fladenbrot",
+			"category": "brot_backwaren",
+			"price": 1.78,
+			"price_unit": "3 Stück",
+			"original_price": 2.67,
+			"discount_label": "3 für 2",
+			"currency": "EUR"
+		},
+		{
+			"name": "Metzger-Frisch Premium Frische Maispoularde",
+			"canonical_name": "maispoularde ganz",
+			"category": "fleisch_wurst",
+			"price": 4.39,
+			"price_unit": "1.4 kg",
+			"unit_price": "1 kg = 5.49 €",
+			"original_price": 5.49,
+			"discount_percent": 20,
+			"currency": "EUR"
+		},
+		{
+			"name": "Metzger-Frisch Frische Hähnchen-Brustfilets",
+			"canonical_name": "hähnchenbrustfilet",
+			"category": "fleisch_wurst",
+			"origin": ["Deutschland"],
+			"price": 5.19,
+			"price_unit": "600 g",
+			"unit_price": "1 kg = 8.65 €",
+			"original_price": 6.79,
+			"discount_percent": 23,
+			"currency": "EUR"
+		},
+		{
+			"name": "Metzger-Frisch Frisches Rinder-Hackfleisch",
+			"canonical_name": "rinderhackfleisch",
+			"category": "fleisch_wurst",
+			"origin": ["Deutschland"],
+			"price": 5.29,
+			"price_unit": "500 g",
+			"unit_price": "1 kg = 10.58 €",
+			"discount_label": "Aktion",
+			"currency": "EUR"
+		},
+		{
+			"name": "Metzgerfrisch Rinder-Cevapcici",
+			"canonical_name": "cevapcici",
+			"category": "fleisch_wurst",
+			"origin": ["Deutschland"],
+			"price": 4.49,
+			"price_unit": "6 Stück, 400 g",
+			"unit_price": "1 kg = 11.23 €",
+			"original_price": 5.79,
+			"discount_percent": 22,
+			"currency": "EUR"
+		},
+		{
+			"name": "XXL Fischerstolz Norwegische Lachsfilet-Portionen",
+			"canonical_name": "lachsfilet",
+			"category": "fisch",
+			"brand": "Fischerstolz",
+			"origin": ["Norwegen"],
+			"price": 15.99,
+			"price_unit": "1 kg, 8x125 g",
+			"currency": "EUR"
+		},
+		{
+			"name": "Dulano Delikatess Schinkenwürfel",
+			"canonical_name": "schinkenwürfel",
+			"category": "fleisch_wurst",
+			"brand": "Dulano",
+			"price": 1.89,
+			"price_unit": "2er-Pack, 250 g",
+			"unit_price": "1 kg = 7.56 €",
+			"original_price": 2.29,
+			"discount_percent": 17,
+			"currency": "EUR"
+		},
+		{
+			"name": "Dulano Lyoner Klassik",
+			"canonical_name": "lyoner",
+			"category": "fleisch_wurst",
+			"brand": "Dulano",
+			"price": 0.69,
+			"price_unit": "200 g",
+			"unit_price": "1 kg = 3.45 €",
+			"original_price": 0.89,
+			"discount_percent": 22,
+			"currency": "EUR"
+		},
+		{
+			"name": "Dulano Mini-Streichwurst",
+			"canonical_name": "streichwurst",
+			"category": "fleisch_wurst",
+			"brand": "Dulano",
+			"price": 1.19,
+			"price_unit": "130 g",
+			"unit_price": "1 kg = 9.15 €",
+			"original_price": 1.49,
+			"discount_percent": 20,
+			"currency": "EUR"
+		},
+		{
+			"name": "Dulano Salami Geflügel",
+			"canonical_name": "geflügelsalami",
+			"category": "fleisch_wurst",
+			"brand": "Dulano",
+			"price": 1.69,
+			"price_unit": "200 g",
+			"unit_price": "1 kg = 8.45 €",
+			"currency": "EUR"
+		},
+		{
+			"name": "Dulano Selection Schwarzwälder Schinken g.g.A.",
+			"canonical_name": "schwarzwälder schinken",
+			"category": "fleisch_wurst",
+			"brand": "Dulano",
+			"price": 2.49,
+			"price_unit": "200 g",
+			"unit_price": "1 kg = 12.45 €",
+			"currency": "EUR"
+		},
+		{
+			"name": "Dulano Delikatess Geflügel-Wiener",
+			"canonical_name": "geflügelwiener",
+			"category": "fleisch_wurst",
+			"brand": "Dulano",
+			"price": 2.59,
+			"price_unit": "300 g",
+			"unit_price": "1 kg = 8.63 €",
+			"currency": "EUR"
+		},
+		{
+			"name": "Dulano Delikatess Kochschinken",
+			"canonical_name": "kochschinken",
+			"category": "fleisch_wurst",
+			"brand": "Dulano",
+			"price": 1.49,
+			"price_unit": "200 g",
+			"unit_price": "1 kg = 7.45 €",
+			"currency": "EUR"
+		},
+		{
+			"name": "Milbona Kashkaval Käse",
+			"canonical_name": "kashkaval käse",
+			"category": "milchprodukte",
+			"brand": "Milbona",
+			"price": 3.99,
+			"price_unit": "750 g",
+			"unit_price": "1 kg = 5.32 €",
+			"original_price": 4.99,
+			"discount_percent": 20,
+			"currency": "EUR"
+		},
+		{
+			"name": "Milbona Sandwich Scheiben",
+			"canonical_name": "sandwichkäse",
+			"category": "milchprodukte",
+			"brand": "Milbona",
+			"price": 1.99,
+			"price_unit": "200 g",
+			"unit_price": "1 kg = 9.95 €",
+			"original_price": 2.49,
+			"discount_percent": 20,
+			"currency": "EUR"
+		},
+		{
+			"name": "Milbona Gorgonzola DOP",
+			"canonical_name": "gorgonzola",
+			"category": "milchprodukte",
+			"brand": "Milbona",
+			"price": 2.49,
+			"price_unit": "200 g",
+			"unit_price": "1 kg = 12.45 €",
+			"original_price": 2.99,
+			"discount_percent": 16,
+			"currency": "EUR"
+		},
+		{
+			"name": "Milbona Mascarpone",
+			"canonical_name": "mascarpone",
+			"category": "milchprodukte",
+			"brand": "Milbona",
+			"price": 1.49,
+			"price_unit": "250 g",
+			"unit_price": "1 kg = 5.96 €",
+			"original_price": 1.79,
+			"discount_percent": 16,
+			"currency": "EUR"
+		},
+		{
+			"name": "Milbona Butterkäse",
+			"canonical_name": "butterkäse",
+			"category": "milchprodukte",
+			"brand": "Milbona",
+			"price": 1.99,
+			"price_unit": "400 g",
+			"unit_price": "1 kg = 4.98 €",
+			"original_price": 2.45,
+			"discount_percent": 18,
+			"currency": "EUR"
+		},
+		{
+			"name": "Junge Winzer Grauburgunder QbA, Weißwein trocken",
+			"canonical_name": "grauburgunder weißwein",
+			"category": "getraenke",
+			"brand": "Junge Winzer",
+			"origin": ["Baden, Deutschland"],
+			"price": 4.79,
+			"price_unit": "0.75 l",
+			"unit_price": "1 l = 6.39 €",
+			"original_price": 5.99,
+			"discount_percent": 20,
+			"currency": "EUR"
+		},
+		{
+			"name": "Dulano Delikatess Hähnchenbrust",
+			"canonical_name": "hähnchenbrust",
+			"category": "fleisch_wurst",
+			"brand": "Dulano",
+			"price": 1.49,
+			"price_unit": "80 g",
+			"unit_price": "1 kg = 18.63 €",
+			"currency": "EUR"
+		},
+		{
+			"name": "Dulano Delikatess Cabanossi",
+			"canonical_name": "cabanossi",
+			"category": "fleisch_wurst",
+			"brand": "Dulano",
+			"price": 2.79,
+			"price_unit": "300 g",
+			"unit_price": "1 kg = 9.30 €",
+			"currency": "EUR"
+		},
+		{
+			"name": "Dulano Delikatess Mini Wiener",
+			"canonical_name": "miniwiener",
+			"category": "fleisch_wurst",
+			"brand": "Dulano",
+			"price": 2.49,
+			"price_unit": "12 Würstchen, 2x160 g",
+			"unit_price": "1 kg = 7.78 €",
+			"currency": "EUR"
+		},
+		{
+			"name": "Dulano Delikatess Salami",
+			"canonical_name": "salami",
+			"category": "fleisch_wurst",
+			"brand": "Dulano",
+			"price": 2.79,
+			"price_unit": "200 g",
+			"unit_price": "1 kg = 13.95 €",
+			"currency": "EUR"
+		},
+		{
+			"name": "Dulano Bierschinken",
+			"canonical_name": "bierschinken",
+			"category": "fleisch_wurst",
+			"brand": "Dulano",
+			"price": 1.19,
+			"price_unit": "150 g",
+			"unit_price": "1 kg = 7.93 €",
+			"currency": "EUR"
+		},
+		{
+			"name": "Dulano Leberwurst",
+			"canonical_name": "leberwurst",
+			"category": "fleisch_wurst",
+			"brand": "Dulano",
+			"price": 1.39,
+			"price_unit": "250 g",
+			"unit_price": "1 kg = 5.56 €",
+			"currency": "EUR"
+		},
+		{
+			"name": "Bioland Käse am Stück",
+			"canonical_name": "bio käse am stück",
+			"category": "milchprodukte",
+			"brand": "Bioland",
+			"price": 1.89,
+			"price_unit": "200 g",
+			"unit_price": "1 kg = 9.45 €",
+			"discount_percent": 17,
+			"currency": "EUR"
+		},
+		{
+			"name": "Bioland Käsescheiben",
+			"canonical_name": "bio käsescheiben",
+			"category": "milchprodukte",
+			"brand": "Bioland",
+			"price": 1.79,
+			"price_unit": "200 g",
+			"unit_price": "1 kg = 8.95 €",
+			"discount_percent": 10,
+			"currency": "EUR"
+		},
+		{
+			"name": "Dulano Krakauer",
+			"canonical_name": "krakauer",
+			"category": "fleisch_wurst",
+			"brand": "Dulano",
+			"price": 6.49,
+			"price_unit": "10er-Pack, 1 kg",
+			"currency": "EUR"
+		}
+	]
+}

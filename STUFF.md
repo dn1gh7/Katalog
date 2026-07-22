@@ -1,0 +1,1 @@
+-- Hide Products from israel with struck through israel flag
